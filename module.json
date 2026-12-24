@@ -1,0 +1,186 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.configuration-extensions.finrep",
+      "freebird.configuration.corep",
+      "freebird.configuration.finrep",
+      "freebird.generated-python.derivations",
+      "freebird.input-extensions.c07",
+      "freebird.input-extensions.c91",
+      "freebird.input-extensions.finrep",
+      "freebird.input-layer.eil",
+      "freebird.intermediate-cubes.c91",
+      "freebird.manual-derivation-extensions.f-04-01-f-05-01",
+      "freebird.manual-derivations.shared",
+      "freebird.non-reference-definition-extensions.finrep",
+      "freebird.non-reference-definitions.finrep",
+      "freebird.reference-definition-extensions.c07",
+      "freebird.reference-definition-extensions.finrep",
+      "freebird.reference-definition-extensions.shared",
+      "freebird.reference-definitions.c07",
+      "freebird.reference-definitions.c91",
+      "freebird.reference-definitions.shared",
+      "freebird.reference-output-layer.c07",
+      "freebird.reference-output-layer.c91",
+      "freebird.reference-output-layer.f-04-01",
+      "freebird.reference-output-layer.f-05-01",
+      "freebird.regulatory-sources.c91",
+      "freebird.report-template-extensions.f-04-01-f-05-01",
+      "freebird.report-template.c-07-00-a",
+      "freebird.report-template.f-04-01",
+      "freebird.report-template.f-05-01",
+      "freebird.report-templates.c91",
+      "freebird.semantic-integration-extensions.f-04-01",
+      "freebird.semantic-integration-extensions.f-05-01",
+      "freebird.semantic-integration-extensions.finrep",
+      "freebird.semantic-integrations.c07",
+      "freebird.semantic-integrations.c91",
+      "freebird.semantic-integrations.f-04-01",
+      "freebird.semantic-integrations.f-05-01",
+      "freebird.semantic-integrations.shared",
+      "freebird.transformations.c07",
+      "freebird.transformations.c91",
+      "freebird.transformations.f-04-01",
+      "freebird.transformations.f-05-01"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.configuration-extensions.finrep": "v1.3.0",
+    "freebird.configuration.corep": "v1.3.0",
+    "freebird.configuration.finrep": "v1.3.0",
+    "freebird.generated-python.derivations": "v1.3.0",
+    "freebird.input-extensions.c07": "v1.3.0",
+    "freebird.input-extensions.c91": "v1.3.0",
+    "freebird.input-extensions.finrep": "v1.3.0",
+    "freebird.input-layer.eil": "v1.3.0",
+    "freebird.intermediate-cubes.c91": "v1.3.0",
+    "freebird.manual-derivation-extensions.f-04-01-f-05-01": "v1.3.0",
+    "freebird.manual-derivations.shared": "v1.3.0",
+    "freebird.non-reference-definition-extensions.finrep": "v1.3.0",
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definition-extensions.c07": "v1.3.0",
+    "freebird.reference-definition-extensions.finrep": "v1.3.0",
+    "freebird.reference-definition-extensions.shared": "v1.3.0",
+    "freebird.reference-definitions.c07": "v1.3.0",
+    "freebird.reference-definitions.c91": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0",
+    "freebird.reference-output-layer.c07": "v1.3.0",
+    "freebird.reference-output-layer.c91": "v1.3.0",
+    "freebird.reference-output-layer.f-04-01": "v1.3.0",
+    "freebird.reference-output-layer.f-05-01": "v1.3.0",
+    "freebird.regulatory-sources.c91": "v1.3.0",
+    "freebird.report-template-extensions.f-04-01-f-05-01": "v1.3.0",
+    "freebird.report-template.c-07-00-a": "v1.3.0",
+    "freebird.report-template.f-04-01": "v1.3.0",
+    "freebird.report-template.f-05-01": "v1.3.0",
+    "freebird.report-templates.c91": "v1.3.0",
+    "freebird.semantic-integration-extensions.f-04-01": "v1.3.0",
+    "freebird.semantic-integration-extensions.f-05-01": "v1.3.0",
+    "freebird.semantic-integration-extensions.finrep": "v1.3.0",
+    "freebird.semantic-integrations.c07": "v1.3.0",
+    "freebird.semantic-integrations.c91": "v1.3.0",
+    "freebird.semantic-integrations.f-04-01": "v1.3.0",
+    "freebird.semantic-integrations.f-05-01": "v1.3.0",
+    "freebird.semantic-integrations.shared": "v1.3.0",
+    "freebird.transformations.c07": "v1.3.0",
+    "freebird.transformations.c91": "v1.3.0",
+    "freebird.transformations.f-04-01": "v1.3.0",
+    "freebird.transformations.f-05-01": "v1.3.0"
+  },
+  "description": "The BirdBench demo: C 91.00 and C 07.00.a as freebird.report-release.corep_finrep reported them, and FINREP F 04.01 and F 05.01 from the ECB modules that freebird.workspace.finrep-all pins, with the demo's EBA-to-FreeBIRD mappings and EBA-vocabulary layouts.",
+  "known_limitations": [
+    {
+      "cause": "freebird.transformations.f-04-01 publishes two statements about INSTTTNL_SCTR that disagree. Its value routine BIRD_EX_VALUE__F_04.01_OL__TYP_INSTRMNT_1115_INSTRMNT_RL__INSTTTNL_SCTR carries the unconditional body 'return self.PRTY.INSTTTNL_SCTR', while 18 'Update DataPointCube' routines assign the same column -- R_F_04.01_R0030 sets it to INSTTTNL_SCTR_S1_MDB where MLTLTRL_DVLPMNT_BNK_INDCTR = MLTLTRL_DVLPMNT_BNK_INDCTR_1. The code generator emits the value routine and not the assignments, so the generated cells filter on a column nothing assigns. The generated F_04_01_OL_logic.py contains no reference to MLTLTRL_DVLPMNT_BNK_INDCTR or S1_MDB, on this root and on finrep-all alike.",
+      "effects": [
+        {
+          "actual": "19400000",
+          "datapoint": "R0010_C0010_OL",
+          "expected": "17400000",
+          "regulatory_template_id": "F_04_01"
+        },
+        {
+          "actual": "6000000",
+          "datapoint": "R0050_C0010_OL",
+          "expected": "4000000",
+          "regulatory_template_id": "F_04_01"
+        },
+        {
+          "actual": "1037759999993",
+          "datapoint": "R0120_C0010_OL",
+          "expected": "21037760000000",
+          "regulatory_template_id": "F_04_01"
+        },
+        {
+          "actual": "300000000",
+          "datapoint": "R0150_C0010_OL",
+          "expected": "20000300000000",
+          "regulatory_template_id": "F_04_01"
+        },
+        {
+          "actual": "33999999993",
+          "datapoint": "R0180_C0010_OL",
+          "expected": "34000000000",
+          "regulatory_template_id": "F_04_01"
+        },
+        {
+          "actual": "37777777699993",
+          "datapoint": "R0190_C0010_OL",
+          "expected": "37777777700000",
+          "regulatory_template_id": "F_04_01"
+        },
+        {
+          "actual": "2000000007000",
+          "datapoint": "R0010_C0005_OL",
+          "expected": "7000",
+          "regulatory_template_id": "F_05_01"
+        },
+        {
+          "actual": "2100000006028",
+          "datapoint": "R0060_C0030_OL",
+          "expected": "6000000000000",
+          "regulatory_template_id": "F_05_01"
+        },
+        {
+          "actual": "4300000012028",
+          "datapoint": "R0080_C0030_OL",
+          "expected": "6200000006000",
+          "regulatory_template_id": "F_05_01"
+        }
+      ],
+      "resolution": "Fixing this means changing freebird.transformations.f-04-01 -- either making the value routine conditional on the indicator, or emitting the row-assignment routines -- which freebird.workspace.finrep-all also pins. It is deliberately out of scope for this root, which exists to report F 04.01 and F 05.01 from the ECB modules without altering finrep-all.",
+      "summary": "Nine datapoints of scenario _002 are reported incorrectly. The same nine fail identically on freebird.workspace.finrep-all, so this root inherits the defect and introduces no regression: 44 of the suite's 53 cases pass on both.",
+      "verified_against": {
+        "modules_imported": 263,
+        "note": "The suite's own EXPLANATION.md documents these nine as intended to pass. That records the author's intent, not an observed result; the nine have never passed.",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+        "result": "0 of the 9 passed; every actual value identical to this root's",
+        "version": "v1.0.0"
+      },
+      "worked_example": "LOAN_DEVELOPMENT_BANK carries 20,000,000,000,000 against a party whose INSTTTNL_SCTR is empty and whose MLTLTRL_DVLPMNT_BNK_INDCTR is 1. R0150 selects S122_A, S122_A_1 and S122_A_2, so without the indicator branch the amount matches no sector row and leaves both R0150 and R0120, the sum row that contains it. LOAN_TRADER_OVERPAID (-7) and STAKE_INSURER's servicer sector account for the remaining differences."
+    }
+  ],
+  "module_id": "freebird.report-release.birdbench-demo",
+  "module_type": "report_specific",
+  "notes": [
+    "v1.0.0 (2026-12-23): the BirdBench demo's root. It succeeds freebird.report-release.corep_finrep_ecb v1.0.4 (commit 5ea1385898bc28280f3422a6d1fa3ee30950f7da), now archived, and installs the same content: every artefact the two roots pin is byte-identical. Only module names, versions and commits differ.",
+    "C 91.00 and C 07.00.a are the modules freebird.report-release.corep_finrep v1.0.0 pinned, unchanged. F 04.01 and F 05.01 are the ECB report-template, reference-output-layer, semantic-integrations and transformations modules that freebird.workspace.finrep-all pins, published from v1.1.0 under the plain names freebird.<kind>.f-04-01 and .f-05-01 instead of with the -ecb suffix.",
+    "The demo installs one root: a build set has a single root module and materialisation replaces the managed directories. So this root is the union of the two reports' modules, rather than freebird.report-release.corep_finrep and freebird.report-release.finrep-f-04-01-f-05-01 side by side.",
+    "Beyond the report modules it pins the layers a FINREP-wide workspace would otherwise supply: freebird.configuration-extensions.finrep, which registers the derivations the shared config leaves disabled, including the eight Annex V types; the input and reference-definition extensions for the items and subdomains the ECB cubes name; and the routine-coordinate mappings.",
+    "Four modules are the demo's own. freebird.semantic-integration-extensions.f-04-01 carries F 04.01's nine mapping assignments, with USER_EBA_qAFF replaced by USER_EBA_qAFF_ANNX_V: the shared EBA_qAFF mapping read on TYP_FNNCL_ASST_INSTRMNT_ANNX_V, which F 04.01's output layer reports on, keeping five member pairs (TYP_INSTRMNT_147, 1114, 1115, 1116 and T2). freebird.semantic-integration-extensions.f-05-01 carries F 05.01's 13 EBA-to-FreeBIRD mapping assignments. freebird.report-template-extensions.f-04-01-f-05-01 carries the 92 EBA-vocabulary header annotations, so F 04.01's and F 05.01's non-reference layouts show the EBA variables and members. freebird.manual-derivation-extensions.f-04-01-f-05-01 carries the corrected short-position accounting classification.",
+    "Every dependency is v1.0.0 content at its v1.0.0 commit, except: the eight F 04.01 and F 05.01 modules and the two renamed extensions at v1.1.0; freebird.semantic-integration-extensions.f-05-01 at v1.0.0, a new module; and freebird.manual-derivation-extensions.f-04-01-f-05-01 at v1.0.1.",
+    "Renamed since freebird.report-release.corep_finrep_ecb v1.0.4, each with unchanged content:\n- `freebird.reference-output-layer.f-04-01-ecb` v1.0.0 -> `freebird.reference-output-layer.f-04-01` v1.1.0\n- `freebird.reference-output-layer.f-05-01-ecb` v1.0.0 -> `freebird.reference-output-layer.f-05-01` v1.1.0\n- `freebird.report-template-extensions.f-04-01-f-05-01-ecb` v1.0.0 -> `freebird.report-template-extensions.f-04-01-f-05-01` v1.1.0\n- `freebird.report-template.f-04-01-ecb` v1.0.0 -> `freebird.report-template.f-04-01` v1.1.0\n- `freebird.report-template.f-05-01-ecb` v1.0.0 -> `freebird.report-template.f-05-01` v1.1.0\n- `freebird.semantic-integration-extensions.f-04-01-ecb` v1.0.1 -> `freebird.semantic-integration-extensions.f-04-01` v1.1.0\n- `freebird.semantic-integrations.f-04-01-ecb` v1.0.0 -> `freebird.semantic-integrations.f-04-01` v1.1.0\n- `freebird.semantic-integrations.f-05-01-ecb` v1.0.0 -> `freebird.semantic-integrations.f-05-01` v1.1.0\n- `freebird.transformations.f-04-01-ecb` v1.0.0 -> `freebird.transformations.f-04-01` v1.1.0\n- `freebird.transformations.f-05-01-ecb` v1.0.0 -> `freebird.transformations.f-05-01` v1.1.0\n- `freebird.semantic-integrations.f-05-01` v1.0.0 (F 05.01's 13 EBA assignments) -> `freebird.semantic-integration-extensions.f-05-01` v1.0.0",
+    "v1.2.1 (2026-12-23): v1.2.1 publishes every active FreeBIRDHub module at one version, each pinning its dependencies to their v1.2.1 commits, and adds the Apache License 2.0 to every repository as LICENSE. Content changes: the copyright and EPL-2.0 header comment is removed from the 51 Python files of freebird.generated-python.derivations and from the short-position derivation in freebird.manual-derivation-extensions.finrep and its copy in freebird.manual-derivation-extensions.f-04-01-f-05-01; and freebird.transformations.f-05-01 drops F 05.01's two TYP_INSTRMNT_147 stub rules on TYP_FNNCL_ASST_INSTRMNT_ANNX_V with their 2 cube links, 8 cube structure item links and 8 value routines. No other artefact changes."
+  ],
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.report-release.birdbench-demo"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
